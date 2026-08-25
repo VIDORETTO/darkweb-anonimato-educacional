@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Leia o aviso legal e ético
+    url: https://github.com/VIDORETTO/darkweb-anonimato-educacional/blob/main/DISCLAIMER.md
+    about: Entenda o escopo e os limites de segurança antes de abrir uma issue.
+  - name: Leia como contribuir
+    url: https://github.com/VIDORETTO/darkweb-anonimato-educacional/blob/main/CONTRIBUTING.md
+    about: Consulte critérios de fontes, processo e conteúdo não aceito.

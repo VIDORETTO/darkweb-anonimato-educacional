@@ -1,0 +1,23 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Segredos e ambientes locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Artefatos locais
+.venv/
+__pycache__/
+node_modules/
+dist/
+build/
+coverage/

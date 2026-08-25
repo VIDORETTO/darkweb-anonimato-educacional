@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se este repositório for útil, cite-o como recurso educacional."
+title: "Anonimato Digital: Análise de Casos da Deep Web"
+type: dataset
+version: "1.0.0"
+date-released: 2026-08-25
+authors:
+  - name: VIDORETTO
+repository-code: "https://github.com/VIDORETTO/darkweb-anonimato-educacional"
+license: CC-BY-SA-4.0
+keywords:
+  - cibersegurança
+  - privacidade digital
+  - OSINT
+  - anonimato
+  - dark web
+  - ética

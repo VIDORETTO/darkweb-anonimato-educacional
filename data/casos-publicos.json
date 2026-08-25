@@ -1,0 +1,103 @@
+[
+  {
+    "id": "silk-road",
+    "nome": "Silk Road",
+    "periodo": {
+      "inicio": 2011,
+      "fim": 2013
+    },
+    "jurisdicoes": [
+      "Estados Unidos"
+    ],
+    "status": "encerrado",
+    "tecnologias_mencionadas": [
+      "Tor",
+      "Bitcoin",
+      "PGP"
+    ],
+    "focos_defensivos": [
+      "limites de anonimato de rede",
+      "correlacao de evidencias publicas",
+      "responsabilidade de administracao"
+    ],
+    "fonte_principal": "https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison"
+  },
+  {
+    "id": "alphabay",
+    "nome": "AlphaBay",
+    "periodo": {
+      "inicio": 2014,
+      "fim": 2017
+    },
+    "jurisdicoes": [
+      "Estados Unidos",
+      "Tailandia",
+      "Canada",
+      "Paises Baixos",
+      "Lituania",
+      "Reino Unido",
+      "Franca"
+    ],
+    "status": "encerrado",
+    "tecnologias_mencionadas": [
+      "Tor",
+      "Bitcoin",
+      "Monero"
+    ],
+    "focos_defensivos": [
+      "centralizacao",
+      "cooperacao internacional",
+      "preservacao de evidencia"
+    ],
+    "fonte_principal": "https://www.justice.gov/archives/opa/pr/alphabay-largest-online-dark-market-shut-down"
+  },
+  {
+    "id": "hansa-market",
+    "nome": "Hansa Market",
+    "periodo": {
+      "inicio": 2013,
+      "fim": 2017
+    },
+    "jurisdicoes": [
+      "Paises Baixos",
+      "Estados Unidos",
+      "Alemanha"
+    ],
+    "status": "encerrado",
+    "tecnologias_mencionadas": [
+      "Tor",
+      "Bitcoin"
+    ],
+    "focos_defensivos": [
+      "infiltracao autorizada",
+      "supervisao judicial",
+      "cooperacao entre agencias"
+    ],
+    "fonte_principal": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-criminal-dark-web-activities-after-globally-coordinated-operation"
+  },
+  {
+    "id": "wall-street-market",
+    "nome": "Wall Street Market",
+    "periodo": {
+      "inicio": 2016,
+      "fim": 2019
+    },
+    "jurisdicoes": [
+      "Alemanha",
+      "Estados Unidos",
+      "Paises Baixos"
+    ],
+    "status": "encerrado",
+    "tecnologias_mencionadas": [
+      "Tor",
+      "Bitcoin",
+      "Monero"
+    ],
+    "focos_defensivos": [
+      "infraestrutura",
+      "administracao de plataforma",
+      "investigacao multijurisdicional"
+    ],
+    "fonte_principal": "https://www.justice.gov/archives/opa/pr/three-germans-who-allegedly-operated-dark-web-marketplace-over-1-million-users-face-us"
+  }
+]
