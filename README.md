@@ -53,7 +53,7 @@ Leia o [aviso legal e ético](DISCLAIMER.md) antes de usar o material.
 | Hansa Market | 2013–2017 | infiltração autorizada e cooperação internacional | [Europol](https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-criminal-dark-web-activities-after-globally-coordinated-operation) |
 | Wall Street Market | 2016–2019 | infraestrutura, administração e rastros financeiros | [DOJ](https://www.justice.gov/archives/opa/pr/three-germans-who-allegedly-operated-dark-web-marketplace-over-1-million-users-face-us) |
 
-Os dados estruturados estão em [data/casos-publicos.json](data/casos-publicos.json). Eles são um índice editorial, não uma base de inteligência operacional.
+* O índice não fixa o ano de início do Hansa; a fonte principal documenta sua tomada e encerramento em 2017.\n\nOs dados estruturados estão em [data/casos-publicos.json](data/casos-publicos.json). Eles são um índice editorial, não uma base de inteligência operacional.
 
 ## Modelo de análise
 
