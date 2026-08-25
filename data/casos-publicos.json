@@ -55,7 +55,7 @@
     "id": "hansa-market",
     "nome": "Hansa Market",
     "periodo": {
-      "inicio": 2013,
+      "inicio": null,
       "fim": 2017
     },
     "jurisdicoes": [
@@ -73,7 +73,8 @@
       "supervisao judicial",
       "cooperacao entre agencias"
     ],
-    "fonte_principal": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-criminal-dark-web-activities-after-globally-coordinated-operation"
+    "fonte_principal": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-criminal-dark-web-activities-after-globally-coordinated-operation",
+    "periodo_nota": "O índice não fixa o ano de início; a fonte principal documenta a tomada e o encerramento em 2017."
   },
   {
     "id": "wall-street-market",
@@ -100,4 +101,4 @@
     ],
     "fonte_principal": "https://www.justice.gov/archives/opa/pr/three-germans-who-allegedly-operated-dark-web-marketplace-over-1-million-users-face-us"
   }
-]
+]\n
