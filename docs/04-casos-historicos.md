@@ -18,9 +18,9 @@ O AlphaBay foi descrito pelo DOJ como um dos maiores mercados ilícitos online a
 
 Fonte principal: [DOJ — AlphaBay encerrado](https://www.justice.gov/archives/opa/pr/alphabay-largest-online-dark-market-shut-down).
 
-## Hansa Market (2013–2017)
+## Hansa Market (até 2017)
 
-A Europol descreve que autoridades neerlandesas assumiram o controle do Hansa em junho de 2017 sob autorização judicial, observaram a operação por um período limitado e encerraram o mercado em julho de 2017. O caso ficou associado à Operation Bayonet e à coordenação com autoridades de outros países.
+A data inicial do mercado não é fixada neste índice. A Europol descreve que autoridades neerlandesas assumiram o controle do Hansa em junho de 2017 sob autorização judicial, observaram a operação por um período limitado e encerraram o mercado em julho de 2017. O caso ficou associado à Operation Bayonet e à coordenação com autoridades de outros países.
 
 **Lição defensiva:** infiltração autorizada e coleta de evidências dependem de regras, escopo, supervisão e cooperação. Para pesquisadores, o caso também mostra o risco de tratar uma plataforma como ambiente confiável apenas porque ela promete privacidade.
 
@@ -40,7 +40,7 @@ Fonte principal: [DOJ — acusações relacionadas ao Wall Street Market](https:
 |---|---:|---:|---|
 | Silk Road | 2011 | 2013 | limites da promessa de anonimato |
 | AlphaBay | 2014 | 2017 | escala, centralização e cooperação |
-| Hansa Market | 2013 | 2017 | infiltração autorizada e supervisão |
+| Hansa Market | não estabelecido | 2017 | infiltração autorizada e supervisão |
 | Wall Street Market | 2016 | 2019 | infraestrutura e investigação internacional |
 
 ## Nota editorial
