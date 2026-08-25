@@ -32,17 +32,22 @@ Este repositório não contém:
 
 Leia o [aviso legal e ético](DISCLAIMER.md) antes de usar o material.
 
+## Guia principal
+
+Para uma visão consolidada, consulte o [Guia geral](docs/00-guia-geral.md), com conceitos, exemplos seguros, metodologia, casos, referências e roteiro de estudo.
+
 ## Navegação
 
-1. [Introdução](docs/01-introducao.md)
-2. [Tecnologias de anonimato](docs/02-tecnologias-de-anonimato.md)
-3. [OPSEC em contexto defensivo](docs/03-opsec-e-praticas.md)
-4. [Casos históricos](docs/04-casos-historicos.md)
-5. [Onde os controles falharam](docs/05-onde-falharam.md)
-6. [Implicações éticas e legais](docs/06-implicacoes-eticas.md)
-7. [Referências](docs/07-referencias.md)
-8. [Metodologia e limitações](docs/08-metodologia-e-limitacoes.md)
-9. [Glossário](docs/glossario.md)
+1. [Guia geral](docs/00-guia-geral.md)
+2. [Introdução](docs/01-introducao.md)
+3. [Tecnologias de anonimato](docs/02-tecnologias-de-anonimato.md)
+4. [OPSEC em contexto defensivo](docs/03-opsec-e-praticas.md)
+5. [Casos históricos](docs/04-casos-historicos.md)
+6. [Onde os controles falharam](docs/05-onde-falharam.md)
+7. [Implicações éticas e legais](docs/06-implicacoes-eticas.md)
+8. [Referências](docs/07-referencias.md)
+9. [Metodologia e limitações](docs/08-metodologia-e-limitacoes.md)
+10. [Glossário](docs/glossario.md)
 
 ## Casos documentados
 
